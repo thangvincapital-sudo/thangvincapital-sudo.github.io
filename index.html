@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đại Thắng – Đất nền sổ đỏ Cam Ranh</title>
+<meta name="description" content="Đại Thắng – nhà đầu tư đất nền 5 năm kinh nghiệm. 28 nền sổ đỏ riêng, đất ở đô thị lâu dài tại Khu dân cư Ba Ngòi, Cam Ranh – Khánh Hòa. Pháp lý trọn gói, hỗ trợ vay ngân hàng.">
+<meta name="theme-color" content="#0b3d47">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,600;1,800&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{
+  --abyss:#082f37;
+  --sea:#0b4f5c;
+  --teal:#13878a;
+  --foam:#9fdcd6;
+  --sand:#f4e7cf;
+  --sand-2:#fbf5ea;
+  --coral:#ff6a4d;
+  --coral-d:#e2492c;
+  --sun:#ffb547;
+  --ink:#0d252b;
+  --muted:#4c6166;
+  --radius:22px;
+  --display:"Be Vietnam Pro",system-ui,sans-serif;
+  --serif:"Playfair Display",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--sand-2);overflow-x:hidden;padding-bottom:96px}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.02em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 16px}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--coral);color:#fff;padding:12px 16px;z-index:200;border-radius:10px}
+.skip:focus{left:8px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:700 16px/1 var(--display);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 10px 24px -10px rgba(255,106,77,.8)}
+.btn-coral:hover{background:var(--coral-d)}
+.btn-zalo{background:#fff;color:var(--sea);border-color:#fff}
+.btn-ghost{background:transparent;color:var(--sea);border-color:var(--sea)}
+.btn-ghost:hover{background:var(--sea);color:#fff}
+
+/* Header */
+.top{position:sticky;top:0;z-index:50;background:rgba(8,47,55,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{font:900 22px/1 var(--display);text-decoration:none;letter-spacing:-.03em;display:flex;align-items:center;gap:8px;min-height:48px}
+/* TODO: thay chữ thương hiệu bằng logo thật */
+.brand i{font:italic 800 22px/1 var(--serif);color:var(--coral)}
+.nav{display:none}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 10px;opacity:.85}
+.nav a:hover{opacity:1;color:var(--foam)}
+.top .btn{min-height:48px;padding:0 18px;font-size:15px}
+@media(min-width:960px){.nav{display:flex;gap:6px}}
+
+/* Hero */
+.hero{position:relative;background:var(--abyss);color:#fff;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:auto -20% -30% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--sun) 0,var(--coral) 45%,transparent 70%);opacity:.55;z-index:-1;filter:blur(6px)}
+.hero .wrap{display:grid;gap:28px;padding-top:28px;padding-bottom:40px}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--foam)}
+.hero h1{font:900 clamp(64px,19vw,184px)/.86 var(--display);letter-spacing:-.055em;margin:14px 0 10px}
+.hero h1 span{display:block}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:2px var(--sand)}
+.slogan{font:italic 800 clamp(26px,7vw,48px)/1.1 var(--serif);color:var(--sand);margin:0 0 16px}
+.slogan em{color:var(--coral);font-style:italic}
+.lead{font-size:18px;color:#d7ecea;max-width:34ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 22px}
+.cta-row .btn{flex:1 1 150px}
+.badges{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.badges li{border:1.5px solid rgba(159,220,214,.5);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px}
+.badges li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.portrait{position:relative;margin:0 auto;width:min(100%,420px)}
+.portrait img{width:100%;height:auto;aspect-ratio:1086/1448;object-fit:cover;border-radius:200px 200px 28px 28px;border:6px solid var(--sand);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.portrait .stamp{position:absolute;left:-6px;bottom:28px;background:var(--coral);color:#fff;border-radius:18px;padding:12px 16px;transform:rotate(-6deg);box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
+.stamp b{display:block;font:900 44px/1 var(--display);letter-spacing:-.04em}
+.stamp span{font-weight:700;font-size:14px}
+.portrait .sun{position:absolute;right:0;top:-10px;width:96px;height:96px;border-radius:50%;background:var(--sun);display:grid;place-items:center;text-align:center;color:var(--abyss);font:800 13px/1.15 var(--display);transform:rotate(10deg);padding:8px}
+@media(min-width:900px){
+  .hero .wrap{grid-template-columns:1.25fr .9fr;align-items:center;padding-top:56px;padding-bottom:72px}
+  .portrait{margin-right:0}
+}
+
+/* Waves */
+.wave{display:block;width:100%;height:56px;margin-top:-1px}
+@media(min-width:900px){.wave{height:96px}}
+.wave-anim path{animation:bob 7s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+
+/* Marquee */
+.marquee{background:var(--coral);color:#fff;overflow:hidden;position:relative;transform:rotate(-1.5deg);margin:-14px -10px 0;padding:14px 0;border-block:3px solid var(--abyss);z-index:2}
+.marquee-track{display:flex;width:max-content;animation:marq 32s linear infinite}
+.marquee ul{display:flex;list-style:none;margin:0;padding:0;flex:none}
+.marquee li{font:800 18px/1 var(--display);white-space:nowrap;padding:0 18px;display:flex;align-items:center;gap:36px;text-transform:uppercase;letter-spacing:.02em}
+.marquee li::after{content:"✺";color:var(--abyss);margin-left:18px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marquee-wrap{overflow:hidden;padding:20px 0 10px;background:var(--sand-2)}
+
+/* Sections */
+section{position:relative}
+section[id]{scroll-margin-top:64px}
+.sec{padding:56px 0}
+@media(min-width:900px){.sec{padding:96px 0}}
+.kicker{font:700 13px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.kicker::before{content:"";width:32px;height:3px;background:var(--coral);border-radius:3px}
+.h2{font:900 clamp(40px,11vw,96px)/.92 var(--display);letter-spacing:-.045em;margin-bottom:20px}
+.h2 .ser{font:italic 800 1em/1 var(--serif);color:var(--coral);letter-spacing:-.02em}
+
+/* About */
+.about{background:var(--sand-2)}
+.about .intro{font-size:19px;max-width:56ch;color:var(--ink)}
+.about .intro::first-letter{font:900 3.4em/.8 var(--serif);float:left;margin:6px 10px 0 0;color:var(--coral)}
+.strengths{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:16px}
+.strengths li{background:#fff;border-radius:var(--radius);padding:22px 22px 20px;border:2px solid var(--sand);position:relative;transition:transform .25s ease,box-shadow .25s ease}
+.strengths li:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 30px -18px rgba(11,79,92,.45)}
+.strengths .ic{width:52px;height:52px;border-radius:16px;background:var(--foam);display:grid;place-items:center;margin-bottom:14px;color:var(--sea)}
+.strengths .ic svg{width:28px;height:28px}
+.strengths h3{font:800 20px/1.25 var(--display);letter-spacing:-.01em;margin-bottom:8px}
+.strengths p{margin:0;color:var(--muted)}
+.strengths li:nth-child(2) .ic{background:#ffd8cd;color:var(--coral-d)}
+.strengths li:nth-child(4) .ic{background:#ffe7bd;color:#9a5b00}
+@media(min-width:720px){.strengths{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){
+  .strengths{grid-template-columns:repeat(6,1fr)}
+  .strengths li{grid-column:span 2}
+  .strengths li:nth-child(1){grid-column:span 3;background:var(--sea);color:#fff;border-color:var(--sea)}
+  .strengths li:nth-child(1) p{color:#cde9e6}
+  .strengths li:nth-child(2){grid-column:span 3;transform:translateY(28px)}
+  .strengths li:nth-child(2):hover{transform:translateY(24px)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+}
+
+/* Numbers */
+.numbers{background:var(--sea);color:#fff}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px}
+.num b{display:block;font:900 clamp(52px,15vw,120px)/.9 var(--display);letter-spacing:-.06em;color:var(--sand)}
+.num b small{font-size:.38em;letter-spacing:-.02em;color:var(--coral)}
+.num span{display:block;margin-top:8px;font-weight:600;font-size:16px;color:#cde9e6;max-width:22ch}
+.num:nth-child(1){grid-column:1/-1}
+.num:nth-child(1) b{font-size:clamp(96px,32vw,220px);color:var(--coral)}
+@media(min-width:900px){.nums{grid-template-columns:1.4fr 1fr 1fr 1fr;align-items:end}.num:nth-child(1){grid-column:auto}}
+
+/* Project */
+.project{background:var(--sand)}
+.project .sub{font:italic 700 clamp(22px,5.6vw,34px)/1.2 var(--serif);color:var(--sea);margin:-6px 0 28px}
+.specs{display:grid;gap:0;margin:0;border-top:3px solid var(--ink)}
+.specs div{display:grid;gap:4px;padding:16px 0;border-bottom:1.5px solid rgba(13,37,43,.18)}
+.specs dt{font:700 13px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.specs dd{margin:0;font-weight:600;font-size:18px}
+@media(min-width:720px){.specs div{grid-template-columns:180px 1fr;align-items:baseline}}
+.price-card{margin-top:32px;background:var(--abyss);color:#fff;border-radius:32px;padding:28px 22px;position:relative;overflow:hidden}
+.price-card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:var(--coral);opacity:.9}
+.price-card > *{position:relative;z-index:1}
+.price-label{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--foam)}
+.price{font:900 clamp(44px,13vw,88px)/.95 var(--display);letter-spacing:-.05em;margin:10px 0 6px}
+.price small{display:block;font:italic 700 20px/1.3 var(--serif);letter-spacing:0;color:var(--sand)}
+.pay{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;color:#d7ecea}
+.pay li{display:flex;gap:10px}
+.pay li::before{content:"→";color:var(--coral);font-weight:800}
+.price-actions{display:flex;flex-direction:column;gap:12px}
+.note-loc{font-size:15px;color:#cde9e6;margin:14px 0 0}
+.ph-grid{display:grid;gap:14px;margin-top:28px}
+.media-grid{display:grid;gap:18px;margin-top:28px}
+@media (min-width:900px){.media-grid{grid-template-columns:1fr 1fr}.media-grid .wide{grid-column:1/-1}}
+.media{margin:0}
+.media button{all:unset;cursor:zoom-in;display:block;border-radius:var(--radius);overflow:hidden;position:relative;background:#fff;box-shadow:0 10px 30px rgba(8,47,55,.14)}
+.media button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.media img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.media button:hover img{transform:scale(1.03)}
+.media .zoom{position:absolute;right:10px;bottom:10px;background:rgba(8,47,55,.82);color:#fff;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px}
+.media figcaption{font-size:15px;color:var(--muted);margin-top:10px;line-height:1.5}
+.media figcaption b{color:var(--sea)}
+.btn-salekit{margin-top:22px}
+.conn{margin-top:44px}
+.conn h3{font:800 clamp(24px,6vw,34px)/1.15 var(--display);margin:0 0 6px;color:var(--abyss)}
+.conn-grid{display:grid;gap:18px;margin-top:20px}
+@media (min-width:900px){.conn-grid{grid-template-columns:1.1fr .9fr;align-items:start}}
+.times{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.times li{background:#fff;border-radius:16px;padding:12px 14px;border:2px solid rgba(19,135,138,.18)}
+.times b{display:block;font:800 22px/1.1 var(--display);color:var(--coral)}
+.times span{font-size:15px;font-weight:600;color:var(--abyss)}
+.times-note{font-size:14px;color:var(--muted);margin-top:10px}
+.why-photo{margin:36px 0 0}
+.why-map{margin:8px 0 32px;max-width:900px}
+.why-map img{border:3px solid var(--sun)}
+.why-photo figcaption b{color:var(--sun)}
+.why-photo img{display:block;width:100%;height:auto;border-radius:var(--radius)}
+.why-photo figcaption{font-size:14px;color:#cde9e6;margin-top:10px;line-height:1.5}
+.ph{border:2.5px dashed var(--teal);border-radius:var(--radius);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:20px;background:repeating-linear-gradient(-45deg,rgba(19,135,138,.06) 0 12px,transparent 12px 24px);color:var(--sea);font-weight:700}
+.ph svg{width:40px;height:40px;margin:0 auto 10px;opacity:.7}
+.ph small{display:block;font-weight:500;color:var(--muted);font-size:14px;margin-top:4px}
+@media(min-width:720px){.ph-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){
+  .project-grid{display:grid;grid-template-columns:1.2fr .9fr;gap:48px;align-items:start}
+  .price-card{margin-top:0;position:sticky;top:96px}
+}
+
+/* Why Cam Ranh */
+.why{background:var(--abyss);color:#fff;overflow:hidden}
+.why .h2 .ser{color:var(--sun)}
+.reasons{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:16px;counter-reset:r}
+.reasons li{counter-increment:r;position:relative;padding:22px 20px 20px 20px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1.5px solid rgba(159,220,214,.22);overflow:hidden}
+.reasons li::before{content:counter(r,decimal-leading-zero);display:block;font:900 64px/.9 var(--display);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px var(--coral);margin-bottom:10px}
+.reasons li:nth-child(3n+2)::before{-webkit-text-stroke-color:var(--sun)}
+.reasons li:nth-child(3n)::before{-webkit-text-stroke-color:var(--foam)}
+.reasons h3{font:800 19px/1.35 var(--display);letter-spacing:-.01em;margin-bottom:8px}
+.reasons p{color:#cde9e6;margin:0 0 10px;font-size:16px}
+.src{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.src a{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 16px;border-radius:999px;background:var(--sand);color:var(--abyss);font-weight:700;font-size:15px;text-decoration:none}
+.src a:hover{background:var(--coral);color:#fff}
+.src a::after{content:"↗"}
+.nolink{display:inline-block;font-size:14px;color:var(--foam);font-style:italic}
+@media(min-width:760px){.reasons{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){
+  .reasons{grid-template-columns:repeat(4,1fr)}
+  .reasons li:nth-child(even){transform:translateY(36px)}
+  .reasons{padding-bottom:36px}
+}
+.reasons li:nth-child(1),.reasons li:nth-child(2){background:linear-gradient(160deg,rgba(255,106,77,.22),rgba(255,255,255,.04))}
+.footnote{margin-top:40px;padding:18px 20px;border-left:4px solid var(--coral);background:rgba(255,255,255,.05);border-radius:0 16px 16px 0;color:#d7ecea;font-size:16px}
+.footnote em{color:var(--foam)}
+
+/* Video */
+.videos{background:var(--sand-2)}
+.vid-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 16px;margin:0 -16px;-webkit-overflow-scrolling:touch}
+.vid{flex:0 0 78%;scroll-snap-align:start;margin:0}
+.vid:first-child{flex-basis:88%}
+.vid-box{aspect-ratio:16/9;background:linear-gradient(135deg,#0d252b,#08333b);border-radius:18px;display:grid;place-items:center;color:#fff;text-align:center;position:relative;overflow:hidden}
+.vid-box .play{width:64px;height:64px;border-radius:50%;background:var(--coral);display:grid;place-items:center;margin:0 auto 10px;font-size:24px;padding-left:4px}
+.vid-box span{font-weight:600;font-size:15px;color:#cde9e6}
+.vid-feature{display:grid;gap:22px;margin-top:24px;align-items:center}
+.vid-tall{max-width:min(270px,72vw);width:100%;margin:0 auto}
+.vid-tall .vid-box{aspect-ratio:9/16;box-shadow:0 18px 40px rgba(8,47,55,.25);border:4px solid var(--coral)}
+.vid-badge{display:inline-block;background:var(--coral);color:#fff;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;letter-spacing:.02em}
+.vid-feature-text h2,.vid-feature-text h3{font:800 clamp(24px,6.4vw,38px)/1.15 var(--display);margin:14px 0 10px;color:var(--abyss)}
+.vid-feature-text p{margin:0 0 18px;font-size:17px}
+.vid-more{font:800 20px/1.2 var(--display);margin:44px 0 14px;color:var(--abyss)}
+@media (min-width:900px){.vid-feature{grid-template-columns:340px 1fr;gap:48px}.vid-tall{max-width:340px;margin:0}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.yt-btn{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
+.yt-btn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yt-btn .play{position:relative;margin:0}
+.yt-btn:focus-visible{outline:3px solid var(--coral);outline-offset:-3px}
+.vid-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid figcaption{font-weight:700;margin-top:10px;font-size:16px}
+@media(min-width:900px){
+  .vid-row{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}
+  .vid{flex:none}
+  .vid-row .vid:first-child{grid-column:span 2;grid-row:span 2}
+  .vid-row .vid:first-child .vid-box{height:calc(100% - 38px);aspect-ratio:auto}
+  .vid-row .vid:first-child .play,.vid-tall .play{width:88px;height:88px;font-size:32px}
+}
+
+/* Gallery */
+.deals{background:var(--sand)}
+.deals .lead2{max-width:60ch;color:var(--muted);font-size:17px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px;list-style:none;padding:0}
+.gallery button{all:unset;cursor:zoom-in;display:block;border-radius:16px;overflow:hidden;position:relative;aspect-ratio:4/3;background:var(--foam)}
+.gallery button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gallery button:hover img{transform:scale(1.06)}
+@media(min-width:900px){
+  .gallery{grid-template-columns:repeat(4,1fr);gap:14px}
+  .gallery li:nth-child(1),.gallery li:nth-child(6){grid-column:span 2;grid-row:span 2}
+  .gallery li:nth-child(1) button,.gallery li:nth-child(6) button{aspect-ratio:auto;height:100%}
+}
+.testi{margin-top:28px}
+.testi .ph{aspect-ratio:auto;min-height:140px}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:300;background:rgba(5,20,24,.94);display:none;align-items:center;justify-content:center;padding:64px 12px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:var(--sand);color:var(--abyss);font:800 24px/1 var(--display);cursor:pointer;display:grid;place-items:center}
+.lb-close{top:10px;right:10px;background:var(--coral);color:#fff}
+.lb-prev{left:10px;bottom:16px}
+.lb-next{right:10px;bottom:16px}
+.lb-count{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:#fff;font-weight:700}
+@media(min-width:900px){.lb-prev,.lb-next{top:50%;bottom:auto;transform:translateY(-50%)}}
+
+/* Form */
+.signup{background:var(--teal);color:#fff;overflow:hidden}
+.signup .h2 .ser{color:var(--sand)}
+.signup p.lead3{font-size:18px;color:#e4f6f4;max-width:40ch}
+.form{background:#fff;color:var(--ink);border-radius:28px;padding:24px 20px;margin-top:24px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field input{width:100%;min-height:52px;border:2px solid #c9d6d8;border-radius:14px;padding:0 14px;font:500 16px var(--display);color:var(--ink);background:var(--sand-2)}
+.field input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px rgba(19,135,138,.2)}
+.field input[aria-invalid="true"]{border-color:var(--coral-d)}
+.err{color:var(--coral-d);font-size:15px;font-weight:600;margin-top:6px;min-height:0}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:700;margin-bottom:8px;padding:0}
+.check{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 14px;border:2px solid #e3e9ea;border-radius:14px;margin-bottom:8px;cursor:pointer;font-weight:600}
+.check input{width:24px;height:24px;accent-color:var(--coral);flex:none}
+.check:has(input:checked){border-color:var(--coral);background:#fff4f1}
+.form .btn{width:100%}
+.thanks{display:none;text-align:center;padding:24px 8px}
+.thanks.show{display:block}
+.thanks .big{font:italic 800 28px/1.2 var(--serif);color:var(--sea);margin-bottom:8px}
+@media(min-width:900px){
+  .signup-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .form{margin-top:0;padding:36px}
+}
+
+/* Footer */
+footer{background:var(--abyss);color:#cde9e6;padding:40px 0 24px}
+footer .fbrand{font:900 clamp(56px,16vw,140px)/.85 var(--display);letter-spacing:-.06em;color:var(--sand);margin-bottom:10px}
+footer .fbrand i{font:italic 800 1em/1 var(--serif);color:var(--coral)}
+footer p{margin:0 0 10px}
+.flinks{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.flinks a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(159,220,214,.4);text-decoration:none;font-weight:600}
+.flinks a:hover{background:var(--sand);color:var(--abyss)}
+.contact-line a{display:inline-flex;align-items:center;min-height:48px;font-weight:700;color:var(--sand)}
+.copy{font-size:14px;opacity:.7;margin-top:20px}
+
+/* Floating CTA */
+.float{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(8,47,55,.55),transparent)}
+.float a{flex:1;min-height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;gap:10px;font:800 17px/1 var(--display);text-decoration:none;box-shadow:0 12px 28px -10px rgba(0,0,0,.55)}
+.float a svg{width:22px;height:22px}
+.f-call{background:var(--coral);color:#fff}
+.f-zalo{background:#0068ff;color:#fff}
+.f-call .pulse{position:relative}
+@media(min-width:900px){
+  .float{left:auto;right:20px;bottom:20px;flex-direction:column;background:none;padding:0;width:200px}
+}
+
+/* Reveal motion */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .marquee-track{flex-wrap:wrap;width:100%}
+  .marquee ul[aria-hidden]{display:none}
+  .marquee ul{flex-wrap:wrap;justify-content:center;row-gap:10px}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+
+<!-- 1. Thanh đầu trang -->
+<header class="top">
+  <div class="wrap">
+    <!-- TODO: logo thật -->
+    <a class="brand" href="#top" aria-label="Đại Thắng – về đầu trang">Đại <i>Thắng</i></a>
+    <nav class="nav" aria-label="Menu chính">
+      <a href="#video-noi-bat">Video</a>
+      <a href="#ve-toi">Về tôi</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#cam-ranh">Vì sao Cam Ranh</a>
+      <a href="#giao-dich">Giao dịch</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+    <a class="btn btn-coral js-tel" href="#">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      Gọi ngay
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 2. Hero -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Nhà đầu tư bất động sản đất nền · 5 năm kinh nghiệm</span>
+      <h1 id="hero-title"><span>Đại</span><span class="outline">Thắng</span></h1>
+      <p class="slogan">Đón sóng Cam Ranh – <em>Nắm trọn tương lai</em></p>
+      <p class="lead">Đất nền sổ đỏ tại Cam Ranh – Khánh Hòa. Khách chỉ việc chọn, mọi thủ tục để mình lo.</p>
+      <div class="cta-row">
+        <a class="btn btn-coral js-tel" href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          Gọi ngay
+        </a>
+        <a class="btn btn-zalo js-zalo" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.7L5 21.5l3.6-1.9c1.1.3 2.2.5 3.4.5 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>
+          Nhắn Zalo
+        </a>
+      </div>
+      <ul class="badges" aria-label="Điểm nổi bật">
+        <li>28 nền sổ đỏ riêng</li>
+        <li>Đất ở đô thị, lâu dài</li>
+        <li>Hỗ trợ vay ngân hàng</li>
+      </ul>
+    </div>
+    <figure class="portrait reveal" style="margin-block:0">
+      <img src="anh/chan-dung.jpg" width="1086" height="1448" alt="Đại Thắng cầm sổ đỏ tại Trung tâm hành chính công phường Ba Ngòi" fetchpriority="high">
+      <div class="stamp" aria-hidden="true"><b>28</b><span>nền sổ đỏ riêng</span></div>
+      <div class="sun" aria-hidden="true">Đón sóng Cam Ranh</div>
+    </figure>
+  </div>
+  <svg class="wave wave-anim" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#13878a" opacity=".55" d="M0 50 C 180 10 360 90 540 50 S 900 10 1080 50 S 1440 90 1480 50 V100 H0z"/><path fill="#fbf5ea" d="M0 70 C 200 30 400 100 620 64 S 1000 30 1200 66 S 1440 80 1480 60 V100 H0z"/></svg>
+</section>
+
+<!-- Marquee -->
+<div class="marquee-wrap">
+  <div class="marquee" role="region" aria-label="Thông tin nhanh">
+    <div class="marquee-track">
+      <ul>
+        <li>28 nền sổ đỏ riêng</li>
+        <li>Đất ở đô thị · Lâu dài</li>
+        <li>Sân bay 36 triệu khách/năm (tầm nhìn 2050)</li>
+        <li>Đường nhựa 18 m (quy hoạch 55 m)</li>
+        <li>Mặt tiền phổ biến 5 m</li>
+        <li>Không thế chấp · Không vướng quy hoạch</li>
+        <li>Hỗ trợ vay ngân hàng</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li>28 nền sổ đỏ riêng</li>
+        <li>Đất ở đô thị · Lâu dài</li>
+        <li>Sân bay 36 triệu khách/năm (tầm nhìn 2050)</li>
+        <li>Đường nhựa 18 m (quy hoạch 55 m)</li>
+        <li>Mặt tiền phổ biến 5 m</li>
+        <li>Không thế chấp · Không vướng quy hoạch</li>
+        <li>Hỗ trợ vay ngân hàng</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- 2b. Video nổi bật (video chạy QC) -->
+<section class="sec featured" id="video-noi-bat" aria-labelledby="feat-title" style="background:#fbf5ea;padding-top:40px">
+  <div class="wrap">
+    <div class="vid-feature reveal">
+      <figure class="vid vid-tall" data-yt="qc"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption class="sr-only">28 nền sổ riêng đón sóng Vin Cam Ranh</figcaption></figure>
+      <div class="vid-feature-text">
+        <span class="vid-badge">★ Video nổi bật</span>
+        <h2 id="feat-title">28 nền sổ riêng đón sóng Vin Cam Ranh</h2>
+        <p>Kết nối ra sân bay, cảng biển và đảo Bình Hưng nổi tiếng – xem trong 1 phút.</p>
+        <a class="btn btn-zalo js-zalo" href="#" target="_blank" rel="noopener">Nhận định vị khu đất qua Zalo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Về Đại Thắng -->
+<section class="sec about" id="ve-toi" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="kicker">Về Đại Thắng</div>
+        <h2 class="h2" id="about-title">Vì sao chọn <span class="ser">Đại Thắng?</span></h2>
+      </div>
+      <p class="intro reveal">Mình là Đại Thắng, 5 năm đầu tư đất nền, tập trung vào Cam Ranh – Khánh Hòa. Mình chỉ chọn những lô đất mình đã kiểm tra kỹ vị trí, quy hoạch và pháp lý, rồi đồng hành cùng khách từ lúc xem đất tới khi cầm sổ.</p>
+    </div>
+    <ul class="strengths">
+      <li class="reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <h3>Chọn đất đúng vị trí, đi trước quy hoạch</h3>
+        <p>Am hiểu quy hoạch, chọn nơi hạ tầng sắp về.</p>
+      </li>
+      <li class="reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h3>Pháp lý trọn gói, sang tên nhanh</h3>
+        <p>“Khách hàng sẽ không phải làm việc gì hết.”</p>
+      </li>
+      <li class="reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+        <h3>Hiểu rõ thị trường Cam Ranh – Khánh Hòa</h3>
+        <p>Nắm giá, nắm khu vực, tư vấn đúng nhu cầu.</p>
+      </li>
+      <li class="reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></div>
+        <h3>Kết nối ngân hàng, hỗ trợ vay tốt</h3>
+        <p>Hạn mức tùy hồ sơ từng khách.</p>
+      </li>
+      <li class="reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M12 17s-3-1.8-3-3.6a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 1.8-3 3.6-3 3.6z"/></svg></div>
+        <h3>Chăm sóc sau khi mua</h3>
+        <p>Bán lại giúp khách, tư vấn xây nhà: “mình làm hết”.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#fbf5ea"><path fill="#0b4f5c" d="M0 40 C 240 100 480 0 720 40 S 1200 100 1440 30 V100 H0z"/></svg>
+
+<!-- Số liệu lớn (chỉ dùng số trong noi-dung.md) -->
+<section class="sec numbers" aria-label="Con số nổi bật" style="padding-top:32px">
+  <div class="wrap">
+    <div class="nums">
+      <div class="num reveal"><b>28</b><span>nền sổ đỏ riêng tại Khu dân cư Ba Ngòi</span></div>
+      <div class="num reveal"><b>5<small> năm</small></b><span>kinh nghiệm đầu tư đất nền</span></div>
+      <div class="num reveal"><b>36<small> triệu</small></b><span>khách/năm – quy hoạch sân bay Cam Ranh (tầm nhìn 2050)</span></div>
+      <div class="num reveal"><b>18<small> m</small></b><span>đường nhựa (quy hoạch 55 m)</span></div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#0b4f5c"><path fill="#f4e7cf" d="M0 60 C 200 10 420 90 700 50 S 1180 0 1440 60 V100 H0z"/></svg>
+
+<!-- 4. Dự án -->
+<section class="sec project" id="du-an" aria-labelledby="project-title" style="padding-top:32px">
+  <div class="wrap">
+    <div class="kicker">Dự án</div>
+    <h2 class="h2 reveal" id="project-title">Khu dân cư <span class="ser">Ba Ngòi</span></h2>
+    <p class="sub reveal">Đón sóng hạ tầng – Đón đầu chu kỳ Cam Ranh</p>
+    <div class="project-grid">
+      <dl class="specs reveal">
+        <div><dt>Vị trí</dt><dd>Phường Ba Ngòi, Cam Ranh, Khánh Hòa</dd></div>
+        <div><dt>Quy mô</dt><dd>28 nền</dd></div>
+        <div><dt>Pháp lý</dt><dd>Sổ đỏ riêng từng nền · Đất ở đô thị · Lâu dài</dd></div>
+        <div><dt>Diện tích</dt><dd>Từ khoảng 100 m², mặt tiền phổ biến 5 m</dd></div>
+        <div><dt>Hạ tầng</dt><dd>Đường nhựa 18 m (quy hoạch 55 m)</dd></div>
+        <div><dt>Tình trạng</dt><dd>Không thế chấp, không vướng quy hoạch, sẵn sàng giao dịch ngay</dd></div>
+      </dl>
+      <aside class="price-card reveal" aria-label="Giá và thanh toán">
+        <div class="price-label">Giá tham khảo</div>
+        <p class="price">Trên dưới<br>5 triệu/m²</p>
+        <ul class="pay">
+          <li>Hỗ trợ vay ngân hàng theo hồ sơ từng khách</li>
+          <li>Thanh toán theo đợt: thương lượng</li>
+        </ul>
+        <div class="price-actions">
+          <a class="btn btn-coral" href="#lien-he" id="btn-bang-gia">Nhận bảng giá chi tiết</a>
+          <a class="btn btn-zalo js-zalo" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.7L5 21.5l3.6-1.9c1.1.3 2.2.5 3.4.5 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>
+            Nhận định vị khu đất qua Zalo
+          </a>
+        </div>
+      </aside>
+    </div>
+    <div class="media-grid">
+      <figure class="media wide reveal">
+        <button type="button" class="js-zoom" data-set="project" data-i="0" aria-label="Xem sơ đồ phân lô cỡ lớn">
+          <img src="anh/so-do-phan-lo.jpg" alt="Sơ đồ phân lô 28 nền CR1–CR28, giáp đường nhựa 18 m (quy hoạch 55 m), đường quy hoạch 16 m và đường hiện trạng 4 m" loading="lazy" width="1800" height="1012">
+          <span class="zoom">Phóng to</span>
+        </button>
+        <figcaption><b>Sơ đồ phân lô 28 nền.</b> Các tuyến đường 55 m và 16 m là quy hoạch, chưa phải hiện trạng.</figcaption>
+      </figure>
+      <figure class="media reveal">
+        <button type="button" class="js-zoom" data-set="project" data-i="1" aria-label="Xem phối cảnh minh họa cỡ lớn">
+          <img src="anh/phoi-canh-minh-hoa.jpg" alt="Phối cảnh minh họa dãy nhà phố bên đường quy hoạch 55 m" loading="lazy" width="1600" height="567">
+          <span class="zoom">Phóng to</span>
+        </button>
+        <figcaption><b>Phối cảnh minh họa.</b> Sản phẩm là đất nền; nhà trong ảnh chỉ mang tính tham khảo.</figcaption>
+      </figure>
+      <figure class="media reveal">
+        <button type="button" class="js-zoom" data-set="project" data-i="2" aria-label="Xem ảnh sổ đỏ mẫu cỡ lớn">
+          <img src="anh/so-hong-mau-da-che.jpg" alt="Ảnh chụp một phần các sổ đỏ của khu dân cư, đã che số seri và sơ đồ thửa" loading="lazy" width="1320" height="884">
+          <span class="zoom">Phóng to</span>
+        </button>
+        <figcaption><b>Sổ đỏ riêng từng nền.</b> Đã che số seri và sơ đồ thửa; bản đầy đủ gửi riêng qua Zalo.</figcaption>
+      </figure>
+    </div>
+    <button type="button" class="btn btn-coral btn-salekit js-zoom" data-set="project" data-i="3">Xem salekit dự án</button>
+
+    <div class="conn">
+      <h3 class="reveal">Kết nối tiện ích</h3>
+      <div class="conn-grid">
+        <figure class="media reveal">
+          <button type="button" class="js-zoom" data-set="project" data-i="4" aria-label="Xem bản đồ vị trí tổng quan cỡ lớn">
+            <img src="anh/ban-do-vi-tri.jpg" alt="Bản đồ vị trí tổng quan khu dân cư tại phường Ba Ngòi, gần cao tốc Bắc – Nam, Quốc lộ 1A, vịnh Cam Ranh và sân bay quốc tế Cam Ranh" loading="lazy" width="1600" height="899">
+            <span class="zoom">Phóng to</span>
+          </button>
+          <figcaption><b>Vị trí tổng quan.</b> Định vị chính xác gửi qua Zalo khi anh/chị liên hệ.</figcaption>
+        </figure>
+        <div class="reveal">
+          <ul class="times">
+            <li><b>1 phút</b><span>Trường học</span></li>
+            <li><b>5 phút</b><span>Nhà ga</span></li>
+            <li><b>7 phút</b><span>Trạm y tế</span></li>
+            <li><b>10 phút</b><span>TTTM Co.opmart</span></li>
+            <li><b>10 phút</b><span>Bến xe</span></li>
+            <li><b>10 phút</b><span>Bệnh viện đa khoa</span></li>
+            <li><b>10 phút</b><span>Vinhomes Cam Ranh</span></li>
+            <li><b>12 phút</b><span>Cao tốc Bắc – Nam</span></li>
+            <li><b>12 phút</b><span>Cảng Ba Ngòi</span></li>
+            <li><b>25 phút</b><span>Sân bay quốc tế Cam Ranh</span></li>
+          </ul>
+          <p class="times-note">Thời gian di chuyển ước tính, theo salekit dự án.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#f4e7cf"><path fill="#13878a" opacity=".6" d="M0 30 C 260 90 520 10 780 50 S 1240 90 1440 40 V100 H0z"/><path fill="#082f37" d="M0 60 C 240 20 500 100 760 64 S 1200 30 1440 70 V100 H0z"/></svg>
+
+<!-- 5. Vì sao Cam Ranh -->
+<section class="sec why" id="cam-ranh" aria-labelledby="why-title" style="padding-top:32px">
+  <div class="wrap">
+    <div class="kicker" style="color:var(--foam)">Vì sao Cam Ranh</div>
+    <h2 class="h2 reveal" id="why-title">Vì sao giá trị đất Cam Ranh <span class="ser">đang lên?</span></h2>
+    <figure class="why-photo why-map reveal" id="ranh-gioi">
+      <img src="anh/ranh-gioi-du-an-lan-can.jpg" alt="Bản đồ ranh giới các dự án lớn quanh Cam Ranh: Đô thị mới Cam Lâm, Vinhomes Cam Ranh, Caraworld, sân bay quốc tế Cam Ranh" loading="lazy" width="1403" height="1166">
+      <figcaption><b>Ranh giới các dự án lớn lân cận</b> quanh vịnh Cam Ranh (tư liệu tham khảo). Không thuộc Khu dân cư Ba Ngòi.</figcaption>
+    </figure>
+    <ol class="reasons">
+      <li class="reveal">
+        <h3>Khánh Hòa đặt mục tiêu thành thành phố trực thuộc Trung ương năm 2030</h3>
+        <p>Theo Nghị quyết 09-NQ/TW.</p>
+        <div class="src"><a href="https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/47417/den-nam-2030-khanh-hoa-tro-thanh-thanh-pho-truc-thuoc-trung-uong" target="_blank" rel="noopener">Nguồn</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Quy hoạch sân bay Cam Ranh đón 36 triệu khách/năm</h3>
+        <p>Tầm nhìn 2050.</p>
+        <div class="src"><a href="https://doanhnhan.baophapluat.vn/quy-hoach-mo-rong-san-bay-cam-ranh-don-36-trieu-khach-nam.html" target="_blank" rel="noopener">Nguồn</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Đường sắt tốc độ cao và mạng lưới cao tốc</h3>
+        <p>Cao tốc Bắc – Nam đã thông suốt qua Khánh Hòa; cao tốc Khánh Hòa – Buôn Ma Thuột thông xe; ga đường sắt tốc độ cao gắn phát triển đô thị TOD.</p>
+        <div class="src">
+          <a href="https://tuoitre.vn/thong-xe-13km-cao-toc-van-phong-nha-trang-cao-toc-bac-nam-thong-suot-tu-tp-hcm-den-van-phong-20260101125229976.htm" target="_blank" rel="noopener" aria-label="Nguồn 1: cao tốc Bắc – Nam">Nguồn 1</a>
+          <a href="https://vnexpress.net/thong-xe-22-km-dau-cao-toc-khanh-hoa-buon-ma-thuot-5078951.html" target="_blank" rel="noopener" aria-label="Nguồn 2: cao tốc Khánh Hòa – Buôn Ma Thuột">Nguồn 2</a>
+          <a href="https://kinhtechungkhoan.vn/duong-sat-toc-do-cao-bac-nam-2-dia-phuong-tang-toc-tai-dinh-cu-va-quy-hoach-ga" target="_blank" rel="noopener" aria-label="Nguồn 3: đường sắt tốc độ cao">Nguồn 3</a>
+        </div>
+      </li>
+      <li class="reveal">
+        <h3>Khởi công Khu đô thị ven vịnh Cam Ranh</h3>
+        <div class="src"><a href="https://baokhanhhoa.vn/chinh-tri/202512/khoi-cong-du-an-khu-do-thi-ven-vinh-cam-ranh-5c2084e/" target="_blank" rel="noopener">Nguồn</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Đề xuất cầu vượt biển nối sân bay Cam Ranh với Ninh Thuận</h3>
+        <div class="src"><a href="https://vnexpress.net/de-xuat-xay-cau-vuot-bien-ket-noi-san-bay-cam-ranh-voi-ninh-thuan-4955545.html" target="_blank" rel="noopener">Nguồn</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Du lịch tăng mạnh</h3>
+        <p>8 tháng năm 2026, Khánh Hòa đón hơn 18 triệu lượt khách (tăng gần 40%).</p>
+        <div class="src"><a href="https://baokhanhhoa.vn/du-lich/202608/8-thang-khanh-hoa-don-hon-18-trieu-luot-khach-du-lich-beb6412/" target="_blank" rel="noopener">Nguồn</a></div>
+      </li>
+      <li class="reveal">
+        <h3>Mặt bằng giá còn thấp</h3>
+        <p>So với các thị trường đã phát triển như Nha Trang, Đà Nẵng, Phú Quốc.</p>
+      </li>
+      <li class="reveal">
+        <h3>Sổ đỏ lâu dài ngày càng khan hiếm</h3>
+        <p>Nhiều dự án tại Bãi Dài là đất thương mại dịch vụ thời hạn 50 năm.</p>
+      </li>
+    </ol>
+    <figure class="why-photo reveal">
+      <img src="anh/vinhomes-cam-ranh-lan-can.jpg" alt="Phối cảnh siêu đô thị biển Vinhomes Cam Ranh bên vịnh Cam Ranh" loading="lazy" width="1600" height="900">
+      <figcaption>Dự án lân cận: Vinhomes Cam Ranh (ảnh phối cảnh của chủ đầu tư Vinhomes). Không thuộc Khu dân cư Ba Ngòi.</figcaption>
+    </figure>
+    <p class="footnote reveal">Các tập đoàn lớn như Vingroup/Vinhomes, KN Holdings đã về Cam Ranh. <em>Đây là các dự án lân cận, không liên quan tới Khu dân cư Ba Ngòi.</em></p>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#082f37"><path fill="#ff6a4d" opacity=".85" d="M0 40 C 220 90 460 10 720 46 S 1180 90 1440 36 V100 H0z"/><path fill="#fbf5ea" d="M0 66 C 260 30 520 100 780 66 S 1220 36 1440 70 V100 H0z"/></svg>
+
+<!-- 6. Video -->
+<section class="sec videos" aria-labelledby="video-title" style="padding-top:32px">
+  <div class="wrap">
+    <div class="kicker">Video khu vực</div>
+    <h2 class="h2 reveal" id="video-title">Cam Ranh qua <span class="ser">ống kính</span></h2>
+    <!-- Link YouTube: điền trong const VIDEOS ở phần <script> cuối trang. Video nổi bật (QC) nằm ngay dưới phần mở đầu. -->
+    <div class="vid-row" style="margin-top:24px">
+      <figure class="vid" data-yt="trungTam"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Trung tâm Cam Ranh</figcaption></figure>
+      <figure class="vid" data-yt="hanhChinh"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Trung tâm hành chính</figcaption></figure>
+      <figure class="vid" data-yt="cangBaNgoi"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Cảng Ba Ngòi</figcaption></figure>
+      <figure class="vid" data-yt="baiDai"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Biển Bãi Dài</figcaption></figure>
+      <figure class="vid" data-yt="vinPhanKhu2"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Phân khu 2 Vin Cam Ranh (dự án lân cận)</figcaption></figure>
+      <figure class="vid" data-yt="vinGioiThieu"><div class="vid-box"><div><div class="play" aria-hidden="true">▶</div><span>Video đang cập nhật</span></div></div><figcaption>Giới thiệu Vin Cam Ranh (dự án lân cận)</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#fbf5ea"><path fill="#f4e7cf" d="M0 50 C 300 0 560 100 860 50 S 1300 10 1440 50 V100 H0z"/></svg>
+
+<!-- 7. Giao dịch thực tế -->
+<section class="sec deals" id="giao-dich" aria-labelledby="deals-title" style="padding-top:32px">
+  <div class="wrap">
+    <div class="kicker">Giao dịch</div>
+    <h2 class="h2 reveal" id="deals-title">Giao dịch <span class="ser">thực tế</span></h2>
+    <p class="lead2 reveal">Hình ảnh ký công chứng cùng khách hàng tại Cam Ranh, tháng 8–9/2025. Thông tin và gương mặt khách hàng đã được làm mờ.</p>
+    <ul class="gallery" id="gallery"></ul>
+    <div class="testi">
+      <!-- TODO: thêm cảm nhận khách hàng thật (không bịa lời khen) -->
+      <div class="ph" role="img" aria-label="Cảm nhận khách hàng – đang cập nhật"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Cảm nhận khách hàng – đang cập nhật</div></div>
+    </div>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true" style="background:#f4e7cf"><path fill="#13878a" d="M0 60 C 240 10 520 90 760 50 S 1220 10 1440 60 V100 H0z"/></svg>
+
+<!-- 8. Đăng ký -->
+<section class="sec signup" id="lien-he" aria-labelledby="form-title" style="padding-top:32px">
+  <div class="wrap signup-grid">
+    <div class="reveal">
+      <div class="kicker" style="color:var(--sand)">Liên hệ</div>
+      <h2 class="h2" id="form-title">Nhận bảng giá <span class="ser">&amp; định vị khu đất</span></h2>
+      <p class="lead3">Để lại số điện thoại, Đại Thắng gửi ngay qua Zalo.</p>
+    </div>
+    <div class="form reveal">
+      <form id="lead-form" novalidate>
+        <div class="field">
+          <label for="f-name">Họ và tên <span aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+          <div class="err" id="e-name" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="f-phone">Số điện thoại <span aria-hidden="true">*</span></label>
+          <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" required aria-describedby="e-phone" placeholder="0xxxxxxxxx">
+          <div class="err" id="e-phone" aria-live="polite"></div>
+        </div>
+        <fieldset>
+          <legend>Anh/chị muốn nhận</legend>
+          <label class="check"><input type="checkbox" name="want" value="bang-gia" id="c-bang-gia"> Bảng giá chi tiết</label>
+          <label class="check"><input type="checkbox" name="want" value="dinh-vi" id="c-dinh-vi"> Định vị khu đất</label>
+        </fieldset>
+        <button class="btn btn-coral" type="submit">Gửi thông tin</button>
+      </form>
+      <div class="thanks" id="thanks" role="status" aria-live="polite" tabindex="-1">
+        <p class="big">Cảm ơn anh/chị!</p>
+        <p>Đại Thắng sẽ liên hệ qua Zalo sớm nhất.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 9. Chân trang -->
+<footer>
+  <div class="wrap">
+    <div class="fbrand">Đại <i>Thắng</i></div>
+    <p><strong>Đại Thắng</strong> — Đầu tư đất nền Cam Ranh – Khánh Hòa</p>
+    <!-- TODO: thay số điện thoại thật & email thật -->
+    <p class="contact-line">Điện thoại / Zalo: <a class="js-tel js-phone-text" href="#">0900 000 000</a> · Email: <a href="mailto:email@dang-cap-nhat.vn">email@dang-cap-nhat.vn</a></p>
+    <div class="flinks">
+      <!-- TODO: link Facebook / TikTok / YouTube thật -->
+      <a href="#">Facebook</a>
+      <a href="#">TikTok</a>
+      <a href="#">YouTube</a>
+    </div>
+    <p class="copy">© 2026 Đại Thắng</p>
+  </div>
+</footer>
+
+<!-- 0. Nút nổi -->
+<div class="float" role="navigation" aria-label="Liên hệ nhanh">
+  <a class="f-call js-tel" href="#">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    Gọi
+  </a>
+  <a class="f-zalo js-zalo" href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.4 5.1 3.7 6.7L5 21.5l3.6-1.9c1.1.3 2.2.5 3.4.5 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg>
+    Zalo
+  </a>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh giao dịch" hidden>
+  <img id="lb-img" src="" alt="">
+  <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Đóng ảnh">✕</button>
+  <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Ảnh trước">‹</button>
+  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Ảnh tiếp">›</button>
+  <div class="lb-count" id="lb-count" aria-live="polite"></div>
+</div>
+
+<!-- TODO: thay số điện thoại thật -->
+<script>
+// TODO: thay số điện thoại thật (chỉ sửa ở đây, mọi link Gọi/Zalo tự cập nhật)
+const PHONE = "0335281331";
+
+// Link YouTube của từng video: dán cả đường link (youtu.be/... hoặc youtube.com/watch?v=...).
+// Để trống "" thì khung hiện "Video đang cập nhật". Ghi null để ẩn hẳn video đó.
+const VIDEOS = {
+  qc:           "https://youtube.com/shorts/U13GKBmBMN8", // ★ Video nổi bật: 28 nền sổ riêng đón sóng Vin Cam Ranh (video chạy QC)
+  trungTam:     "https://youtu.be/LfMl-NKigLY",           // Trung tâm Cam Ranh
+  hanhChinh:    "https://youtu.be/w3TzXCdecoE",           // Trung tâm hành chính
+  cangBaNgoi:   "https://youtu.be/UR67SFmUzq0",           // Cảng Ba Ngòi
+  baiDai:       "https://youtu.be/QUzkJz4WWYk",           // Biển Bãi Dài
+  vinPhanKhu2:  "https://youtu.be/Dae3RgmKuB0",           // Phân khu 2 Vin Cam Ranh (dự án lân cận)
+  vinGioiThieu: "https://youtu.be/X_etTl1Ihfo"            // Giới thiệu Vin Cam Ranh (dự án lân cận)
+};
+
+(function(){
+  const ytId = u => { const m = String(u || "").match(/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/); return m ? m[1] : (/^[\w-]{11}$/.test(u) ? u : ""); };
+  document.querySelectorAll("figure[data-yt]").forEach(fig => {
+    const val = VIDEOS[fig.dataset.yt];
+    if (val === null) { fig.remove(); return; }
+    const id = ytId(val);
+    if (!id) return;
+    const box = fig.querySelector(".vid-box");
+    const title = fig.querySelector("figcaption").textContent;
+    box.innerHTML = '<button type="button" class="yt-btn" aria-label="Phát video: ' + title + '"><img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button>';
+    box.querySelector("button").addEventListener("click", () => {
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0" title="' + title + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    });
+  });
+})();
+
+(function(){
+  document.body.classList.remove("no-js");
+  const fmt = PHONE.replace(/^(\d{4})(\d{3})(\d{3})$/, "$1 $2 $3");
+  document.querySelectorAll(".js-tel").forEach(a => a.href = "tel:" + PHONE);
+  document.querySelectorAll(".js-zalo").forEach(a => a.href = "https://zalo.me/" + PHONE);
+  document.querySelectorAll(".js-phone-text").forEach(el => el.textContent = fmt);
+
+  // Gallery
+  const ALT = "Đại Thắng ký công chứng chuyển nhượng cho khách hàng";
+  const A = "anh/";
+  const SETS = {
+    deals: Array.from({length:8}, (_, i) => ({src: A + "giao-dich-" + (i+1) + ".jpg", alt: ALT + " (ảnh " + (i+1) + ")"})),
+    project: [
+      {src: A + "so-do-phan-lo.jpg", alt: "Sơ đồ phân lô 28 nền"},
+      {src: A + "phoi-canh-minh-hoa.jpg", alt: "Phối cảnh minh họa"},
+      {src: A + "so-hong-mau-da-che.jpg", alt: "Sổ đỏ mẫu đã che thông tin"},
+      {src: A + "salekit-day-du.jpg", alt: "Salekit Khu dân cư Ba Ngòi"},
+      {src: A + "ban-do-vi-tri.jpg", alt: "Bản đồ vị trí tổng quan"},
+      {src: A + "tien-ich-ket-noi.jpg", alt: "Kết nối tiện ích xung quanh"}
+    ]
+  };
+  let imgs = SETS.deals;
+  const gal = document.getElementById("gallery");
+  SETS.deals.forEach((it, i) => {
+    const li = document.createElement("li");
+    li.className = "reveal";
+    li.innerHTML = '<button type="button" aria-label="Xem ảnh giao dịch ' + (i+1) + ' cỡ lớn"><img src="' + it.src + '" alt="' + ALT + '" loading="lazy" width="1600" height="1200"></button>';
+    li.querySelector("button").addEventListener("click", () => openLb(i, "deals"));
+    gal.appendChild(li);
+  });
+  document.querySelectorAll(".js-zoom").forEach(b => b.addEventListener("click", () => openLb(+b.dataset.i, b.dataset.set)));
+
+  // Lightbox
+  const lb = document.getElementById("lb"), lbImg = document.getElementById("lb-img"),
+        lbCount = document.getElementById("lb-count"), lbClose = document.getElementById("lb-close");
+  let cur = 0, lastFocus = null;
+  function show(i){
+    cur = (i + imgs.length) % imgs.length;
+    lbImg.src = imgs[cur].src; lbImg.alt = imgs[cur].alt;
+    lbCount.textContent = (cur+1) + " / " + imgs.length;
+  }
+  function openLb(i, set){
+    imgs = SETS[set || "deals"];
+    lb.setAttribute("aria-label", set === "project" ? "Xem ảnh dự án" : "Xem ảnh giao dịch");
+    lastFocus = document.activeElement;
+    show(i); lb.hidden = false; lb.classList.add("open");
+    document.body.style.overflow = "hidden"; lbClose.focus();
+  }
+  function closeLb(){
+    lb.classList.remove("open"); lb.hidden = true;
+    document.body.style.overflow = ""; if (lastFocus) lastFocus.focus();
+  }
+  lbClose.addEventListener("click", closeLb);
+  document.getElementById("lb-prev").addEventListener("click", () => show(cur-1));
+  document.getElementById("lb-next").addEventListener("click", () => show(cur+1));
+  lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", e => {
+    if (lb.hidden) return;
+    if (e.key === "Escape") closeLb();
+    else if (e.key === "ArrowLeft") show(cur-1);
+    else if (e.key === "ArrowRight") show(cur+1);
+    else if (e.key === "Tab") {
+      const f = lb.querySelectorAll("button"); const first = f[0], last = f[f.length-1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // "Nhận bảng giá chi tiết" -> cuộn tới form, chọn sẵn "Bảng giá chi tiết"
+  document.getElementById("btn-bang-gia").addEventListener("click", e => {
+    e.preventDefault();
+    document.getElementById("c-bang-gia").checked = true;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.getElementById("lien-he").scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"});
+    setTimeout(() => document.getElementById("f-name").focus({preventScroll:true}), reduce ? 0 : 600);
+  });
+
+  // Form
+  const form = document.getElementById("lead-form");
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const nameEl = document.getElementById("f-name"), phoneEl = document.getElementById("f-phone");
+    const name = nameEl.value.trim();
+    const phone = phoneEl.value.replace(/[\s.\-]/g, "");
+    let ok = true;
+    const setErr = (input, id, msg) => {
+      document.getElementById(id).textContent = msg;
+      input.setAttribute("aria-invalid", msg ? "true" : "false");
+      if (msg && ok) { input.focus(); ok = false; }
+    };
+    setErr(nameEl, "e-name", name ? "" : "Vui lòng nhập họ và tên.");
+    setErr(phoneEl, "e-phone", /^0\d{9}$/.test(phone) ? "" : "Số điện thoại cần đủ 10 số và bắt đầu bằng 0.");
+    if (!ok) return;
+    // TODO: nối form với Zalo OA (hiện KHÔNG gửi dữ liệu đi đâu cả)
+    form.hidden = true;
+    const t = document.getElementById("thanks");
+    t.classList.add("show"); t.focus();
+  });
+
+  // Reveal on scroll
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    els.forEach(el => el.classList.add("in"));
+  } else {
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, {rootMargin: "0px 0px -8% 0px", threshold: 0.08});
+    els.forEach(el => io.observe(el));
+  }
+})();
+</script>
+</body>
+</html>
