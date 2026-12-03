@@ -294,6 +294,11 @@ section[id]{scroll-margin-top:64px}
 .field{margin-bottom:16px}
 .field label{display:block;font-weight:700;margin-bottom:6px}
 .field input{width:100%;min-height:52px;border:2px solid #e2cfd2;border-radius:14px;padding:0 14px;font:500 16px var(--display);color:var(--ink);background:var(--sand-2)}
+.field select{width:100%;min-height:52px;border:2px solid #e2cfd2;border-radius:14px;padding:0 14px;font:500 16px var(--display);color:var(--ink);background:var(--sand-2)}
+.field select:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px rgba(139,35,51,.2)}
+.opt{font-weight:500;opacity:.7}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .btn[disabled]{opacity:.7;cursor:wait}
 .field input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px rgba(139,35,51,.2)}
 .field input[aria-invalid="true"]{border-color:var(--coral-d)}
 .err{color:var(--coral-d);font-size:15px;font-weight:600;margin-top:6px;min-height:0}
@@ -696,7 +701,8 @@ footer p{margin:0 0 10px}
       <p class="lead3">Để lại số điện thoại, Đại Thắng gửi ngay qua Zalo.</p>
     </div>
     <div class="form reveal">
-      <form id="lead-form" novalidate>
+      <form id="lead-form" data-form="trang_chu" novalidate>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <div class="field">
           <label for="f-name">Họ và tên <span aria-hidden="true">*</span></label>
           <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
@@ -707,12 +713,23 @@ footer p{margin:0 0 10px}
           <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" required aria-describedby="e-phone" placeholder="0xxxxxxxxx">
           <div class="err" id="e-phone" aria-live="polite"></div>
         </div>
+        <div class="field">
+          <label for="f-budget">Tài chính dự kiến <span class="opt">(không bắt buộc)</span></label>
+          <select id="f-budget" name="budget">
+            <option value="">– Chọn khoảng –</option>
+            <option>Dưới 500 triệu</option>
+            <option>500 triệu – 1 tỷ</option>
+            <option>1 – 2 tỷ</option>
+            <option>2 – 5 tỷ</option>
+            <option>Trên 5 tỷ</option>
+          </select>
+        </div>
         <fieldset>
           <legend>Anh/chị muốn nhận</legend>
           <label class="check"><input type="checkbox" name="want" value="bang-gia" id="c-bang-gia"> Bảng giá chi tiết</label>
           <label class="check"><input type="checkbox" name="want" value="dinh-vi" id="c-dinh-vi"> Định vị khu đất</label>
         </fieldset>
-        <button class="btn btn-coral" type="submit">Gửi thông tin</button>
+        <button class="btn btn-coral" type="submit" id="f-submit">Gửi thông tin</button>
       </form>
       <div class="thanks" id="thanks" role="status" aria-live="polite" tabindex="-1">
         <p class="big">Cảm ơn anh/chị!</p>
@@ -766,6 +783,44 @@ footer p{margin:0 0 10px}
 <script>
 // TODO: thay số điện thoại thật (chỉ sửa ở đây, mọi link Gọi/Zalo tự cập nhật)
 const PHONE = "0335281331";
+
+// Link Web App của Google Apps Script (sổ khách + báo Zalo). Xem 05-khach-hang/HUONG-DAN.md
+// Để trống "" thì form chỉ hiện lời cảm ơn, KHÔNG gửi đi đâu.
+const FORM_URL = "";
+
+// Ghi nhận nguồn khách: số lần vào web, nguồn lần đầu, nguồn lần này (utm_source / utm_medium / utm_campaign)
+const TRACK = (function(){
+  const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch(_) { return null; } };
+  const q = new URLSearchParams(location.search);
+  let src = "";
+  if (q.get("utm_source")) src = [q.get("utm_source"), q.get("utm_medium"), q.get("utm_campaign")].filter(Boolean).join(" / ");
+  else if (q.get("fbclid")) src = "facebook / quang-cao-hoac-bai-dang";
+  else if (q.get("gclid")) src = "google / quang-cao";
+  else if (q.get("ttclid")) src = "tiktok / quang-cao";
+  else if (document.referrer) {
+    try { const h = new URL(document.referrer).hostname; if (h !== location.hostname) src = h.replace(/^(www|m|l|lm)\./, "") + " / gioi-thieu"; } catch(_) {}
+  }
+  let newVisit = false;
+  try { newVisit = !sessionStorage.getItem("dt_s"); sessionStorage.setItem("dt_s", "1"); } catch(_) {}
+  if (newVisit) ls("dt_visits", String((+ls("dt_visits") || 0) + 1));
+  if (src) { if (!ls("dt_first")) ls("dt_first", src); ls("dt_last", src); }
+  const ua = navigator.userAgent;
+  return {
+    visits: +ls("dt_visits") || 1,
+    firstSource: ls("dt_first") || "truy cập trực tiếp",
+    source: ls("dt_last") || "truy cập trực tiếp",
+    device: /iPad|Tablet/i.test(ua) ? "Máy tính bảng" : /Mobi|Android|iPhone/i.test(ua) ? "Điện thoại" : "Máy tính"
+  };
+})();
+
+// Gửi lại form bị lỗi mạng lần trước (nếu có)
+(function(){
+  if (!FORM_URL) return;
+  let p = null; try { p = localStorage.getItem("dt_pending"); } catch(_) {}
+  if (!p) return;
+  fetch(FORM_URL, {method: "POST", mode: "no-cors", body: p})
+    .then(() => { try { localStorage.removeItem("dt_pending"); } catch(_) {} }).catch(() => {});
+})();
 
 // Link YouTube của từng video: dán cả đường link (youtu.be/... hoặc youtube.com/watch?v=...).
 // Để trống "" thì khung hiện "Video đang cập nhật". Ghi null để ẩn hẳn video đó.
@@ -874,8 +929,10 @@ const VIDEOS = {
 
   // Form
   const form = document.getElementById("lead-form");
-  form.addEventListener("submit", e => {
+  form.addEventListener("submit", async e => {
     e.preventDefault();
+    const btn = document.getElementById("f-submit");
+    if (btn.disabled) return;
     const nameEl = document.getElementById("f-name"), phoneEl = document.getElementById("f-phone");
     const name = nameEl.value.trim();
     const phone = phoneEl.value.replace(/[\s.\-]/g, "");
@@ -888,7 +945,30 @@ const VIDEOS = {
     setErr(nameEl, "e-name", name ? "" : "Vui lòng nhập họ và tên.");
     setErr(phoneEl, "e-phone", /^0\d{9}$/.test(phone) ? "" : "Số điện thoại cần đủ 10 số và bắt đầu bằng 0.");
     if (!ok) return;
-    // TODO: nối form với Zalo OA (hiện KHÔNG gửi dữ liệu đi đâu cả)
+    if (FORM_URL) {
+      btn.disabled = true; btn.textContent = "Đang gửi...";
+      const withTimeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), ms))]);
+      // Vị trí gần đúng theo mạng internet (chỉ cấp tỉnh/thành phố)
+      let loc = "";
+      try {
+        const g = await withTimeout(fetch("https://get.geojs.io/v1/ip/geo.json").then(r => r.json()), 2500);
+        loc = [g.city, g.region].filter(Boolean).join(", ") || g.country || "";
+      } catch(_) {}
+      const data = JSON.stringify({
+        name, phone,
+        budget: document.getElementById("f-budget").value,
+        want: Array.from(form.querySelectorAll('input[name="want"]:checked')).map(c => c.parentElement.textContent.trim()).join(", "),
+        website: form.elements.website.value,
+        location: loc, device: TRACK.device, visits: TRACK.visits,
+        firstSource: TRACK.firstSource, source: TRACK.source,
+        form: form.dataset.form, page: location.pathname
+      });
+      try {
+        await withTimeout(fetch(FORM_URL, {method: "POST", mode: "no-cors", body: data}), 15000);
+      } catch(_) {
+        try { localStorage.setItem("dt_pending", data); } catch(__) {}
+      }
+    }
     form.hidden = true;
     const t = document.getElementById("thanks");
     t.classList.add("show"); t.focus();
