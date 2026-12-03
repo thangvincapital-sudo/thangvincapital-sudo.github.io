@@ -299,6 +299,7 @@ section[id]{scroll-margin-top:64px}
 .opt{font-weight:500;opacity:.7}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form .btn[disabled]{opacity:.7;cursor:wait}
+.consent{font-size:13px;line-height:1.5;color:var(--muted);margin:12px 0 0;text-align:center}
 .field input:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 4px rgba(139,35,51,.2)}
 .field input[aria-invalid="true"]{border-color:var(--coral-d)}
 .err{color:var(--coral-d);font-size:15px;font-weight:600;margin-top:6px;min-height:0}
@@ -730,6 +731,7 @@ footer p{margin:0 0 10px}
           <label class="check"><input type="checkbox" name="want" value="dinh-vi" id="c-dinh-vi"> Định vị khu đất</label>
         </fieldset>
         <button class="btn btn-coral" type="submit" id="f-submit">Gửi thông tin</button>
+        <p class="consent">Bằng việc gửi, anh/chị đồng ý để Đại Thắng lưu thông tin và liên hệ tư vấn qua điện thoại/Zalo.</p>
       </form>
       <div class="thanks" id="thanks" role="status" aria-live="polite" tabindex="-1">
         <p class="big">Cảm ơn anh/chị!</p>
@@ -786,7 +788,7 @@ const PHONE = "0335281331";
 
 // Link Web App của Google Apps Script (sổ khách + báo Zalo). Xem 05-khach-hang/HUONG-DAN.md
 // Để trống "" thì form chỉ hiện lời cảm ơn, KHÔNG gửi đi đâu.
-const FORM_URL = "";
+const FORM_URL = "https://script.google.com/macros/s/AKfycbxIJWCBfAAU6q2VH3IGjNDL5wpZgHF_sfFkR5nlRN53CdgIoL5voEjZArbQOuglasvwmA/exec";
 
 // Ghi nhận nguồn khách: số lần vào web, nguồn lần đầu, nguồn lần này (utm_source / utm_medium / utm_campaign)
 const TRACK = (function(){

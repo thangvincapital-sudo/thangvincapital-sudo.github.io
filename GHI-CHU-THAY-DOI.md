@@ -3,6 +3,11 @@
 Trang: https://thangvincapital-sudo.github.io
 Mới nhất ở trên cùng. Mỗi lần sửa trang thì ghi thêm một mục.
 
+## 03/12/2026 (chiều) – Form đã nối Sổ khách + báo Zalo
+- Form gửi thật về Google Apps Script: mỗi khách để lại số được ghi vào Google Sheet **"Sổ khách Đại Thắng"** và báo ngay về Zalo qua bot **"Báo khách Đại Thắng"** (tên, số điện thoại, tài chính, vị trí gần đúng, nguồn khách, giờ).
+- Thêm dòng xin đồng ý dưới nút Gửi: "Bằng việc gửi, anh/chị đồng ý để Đại Thắng lưu thông tin và liên hệ tư vấn qua điện thoại/Zalo."
+- Đã gửi thử từ Apps Script: tin Zalo và dòng trong Sheet hiện đúng.
+
 ## 03/12/2026 – Form nhận khách
 - Thêm ô **"Tài chính dự kiến"** (không bắt buộc): Dưới 500 triệu · 500 triệu – 1 tỷ · 1 – 2 tỷ · 2 – 5 tỷ · Trên 5 tỷ.
 - Website tự ghi **nguồn khách**: số lần vào web, nguồn lần đầu, nguồn lần này (theo đuôi `utm_...` của link, hoặc tự nhận Facebook / Google / TikTok), loại thiết bị, vị trí gần đúng (tỉnh/thành).
